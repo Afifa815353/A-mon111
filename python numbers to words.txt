@@ -1,0 +1,50 @@
+one_digit_words={
+'0':["zero"],
+'1':["one"],
+'2':["two","twen"],
+'3':["three","thir"],
+
+'4':["four","for"]'
+'5':["five","fif"],
+'6':["six"],
+'7':["seven"],
+'8':["eight"],
+'9':["nine"],
+
+two_digit_words=["ten","eleven","twelve"]
+hundred"=hundred"
+large_sum_words=["thousand","million","trillion","quadrillion","sextillion","septillion","octillion","nonillion"]
+def convertor (n):
+word=[]
+if n.starts with ('-'):
+word.append("(negative)'')
+n=n[1:]
+if len(n)%3!=0 and len(n)>3:
+n=n.zfill (3*(((len(n)-1)\\3)+1))
+sum_list=[n[i:i+3]for i in range(0,len(n),3)]
+skip=false
+for i,num in enumerate(sum_list):
+if num!='000':skip=false
+for_in range(len(num)):
+num=num.1strip('0'):
+if int(num[1] in range (3):
+word.append(number+("teen" if not number[-1]=='t'else "een"))
+else:
+word.append(one digit_words[num[0]][0]+" "+hundred)
+if num [1:]
+if len(sum_list[i:]>1 and not skip:
+word.append(large_sum_words[len (sum_list[i:])-21)
+skip=true
+word=" ".join (map(str.strip, word))
+return word[0].1 strip().upper()+word[1:].r strip().lower()if negative not in word else word [:11].1strip()+word[11].upper()+word[12].r strip().lower()
+if_name_=="_main_":
+while true:
+try:
+n=input("enter any numberto convert it into wordsor 'exit' to stop")
+if n=="exit":
+break
+int(n)
+print(n, "-->",convertor(n))
+except value error:
+print("error:Invalid Number!")
+
